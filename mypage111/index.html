@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>动物决定运势</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <div class="main-card">
+
+      <div class="cover-section" id="coverSection">
+        <img id="coverImage" src="images/cover.jpg" alt="封面图" class="cover-image">
+        <h1 class="main-title">动物决定运势</h1>
+        <p class="sub-title">点一点，看看今天是哪只动物在决定你的命运。</p>
+        <button id="startBtn" class="main-btn">开始测试</button>
+      </div>
+
+      <div class="game-section hidden" id="gameSection">
+        <div class="mode-title">选择玩法</div>
+
+        <div class="mode-list">
+          <button class="mode-btn active-mode" data-mode="daily">今日运势</button>
+          <button class="mode-btn" data-mode="love">恋爱签</button>
+          <button class="mode-btn" data-mode="study">学习签</button>
+          <button class="mode-btn" data-mode="adventure">冒险签</button>
+          <button class="mode-btn" data-mode="hidden">隐藏彩蛋</button>
+        </div>
+
+        <div class="desc-box">
+          当前玩法：<span id="currentModeText">今日运势</span>
+        </div>
+
+        <div class="result-card">
+          <img id="photo" src="images/cover.jpg" alt="动物图片" class="animal-image">
+
+          <div class="badge-row">
+            <span class="badge" id="rarityBadge">未抽取</span>
+            <span class="badge" id="modeBadge">模式：今日运势</span>
+          </div>
+
+          <h2 id="animalName" class="animal-name">等待抽取</h2>
+          <p id="animalTitle" class="animal-title">点击按钮，看看今天属于哪只动漫动物。</p>
+
+          <div class="fortune-box">
+            <div class="fortune-item">
+              <span class="fortune-label">运势指数</span>
+              <span id="fortuneScore" class="fortune-value">--</span>
+            </div>
+
+            <div class="fortune-item">
+              <span class="fortune-label">幸运色</span>
+              <span id="luckyColor" class="fortune-value">--</span>
+            </div>
+
+            <div class="fortune-item">
+              <span class="fortune-label">幸运数字</span>
+              <span id="luckyNumber" class="fortune-value">--</span>
+            </div>
+          </div>
+
+          <div class="story-box">
+            <div class="story-title">今日解读</div>
+            <p id="resultText">点击下方按钮开始抽取。</p>
+          </div>
+
+          <div class="story-box">
+            <div class="story-title">行动建议</div>
+            <p id="adviceText">还没有建议，先抽一次吧。</p>
+          </div>
+
+          <div class="btn-group">
+            <button id="drawBtn" class="main-btn">抽一次</button>
+            <button id="tripleBtn" class="sub-btn">连抽三次</button>
+            <button id="resetBtn" class="sub-btn">返回封面</button>
+          </div>
+        </div>
+
+        <div class="history-box">
+          <div class="history-title">最近抽卡记录</div>
+          <ul id="historyList" class="history-list">
+            <li>还没有记录</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
